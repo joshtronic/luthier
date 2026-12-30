@@ -1,10 +1,10 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.isStudlyCapped = void 0;
-var isStudlyCapped = function (str) {
-    var isStudly = true;
-    var shouldBeUpperCased = true;
-    str.split('').forEach(function (chr) {
+const isStudlyCapped = (str) => {
+    let isStudly = true;
+    let shouldBeUpperCased = true;
+    str.split('').forEach((chr) => {
         if (isStudly) {
             if (shouldBeUpperCased) {
                 if (!/[A-Z]/.test(chr)) {

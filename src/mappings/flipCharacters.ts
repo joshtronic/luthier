@@ -88,7 +88,6 @@ const flipCharacters: { [chr: string]: string } = {
   Ԁ: 'P',
   ტ: 'Q',
   ᴚ: 'R',
-  // eslint-disable-next-line quote-props
   'Ʇ': 'T',
   Ո: 'U',
   Λ: 'V',
