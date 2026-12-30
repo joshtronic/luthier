@@ -38,6 +38,8 @@
     "lint": "eslint src tests",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "check:commits": "node scripts/check-commit-messages.js"
+    "check:commits": "node scripts/check-commit-messages.js",
+    "check": "npm run build && npm run lint && npm run test:coverage",
+    "prepare": "git config core.hooksPath .githooks"
   }
 }

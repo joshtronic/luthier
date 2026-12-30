@@ -22,3 +22,8 @@ lines at 72 characters and leave a blank line between the subject and body.
 
 GitHub pull requests are merged with merge commits. CI checks the format of
 non-merge commits in the pull request.
+
+Running `npm install` or `npm ci` configures a pre-push hook. It runs
+`npm run check`, which builds the project, runs ESLint, and runs the test suite
+with coverage thresholds. You can run the same checks manually with
+`npm run check`.
