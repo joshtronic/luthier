@@ -10,7 +10,7 @@
   },
   "author": "Josh Sherman <hello@joshtronic.com>",
   "homepage": "https://github.com/joshtronic/luthier",
-  "license": "MIT",
+  "license": "GPL-3.0-or-later",
   "bugs": {
     "url": "https://github.com/joshtronic/luthier/issues"
   },

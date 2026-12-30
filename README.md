@@ -385,4 +385,4 @@ Unlike `startCase`, the `upperCaseWords` method does not apply
 
 ## License
 
-MIT
+GNU General Public License version 3 or later. See [LICENSE](LICENSE) for details.
