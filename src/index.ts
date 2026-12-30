@@ -43,6 +43,7 @@ export * from './functions/plural';
 export * from './functions/random';
 export * from './functions/reverse';
 export * from './functions/rot13';
+export * from './functions/singular';
 export * from './functions/shuffle';
 export * from './functions/snakeCase';
 export * from './functions/startCase';
