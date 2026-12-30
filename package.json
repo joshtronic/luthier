@@ -17,6 +17,10 @@
   "engines": {
     "node": ">=22"
   },
+  "overrides": {
+    "glob": "^15.0.20",
+    "minimatch": "^11.0.31"
+  },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.1.2",
@@ -24,7 +28,7 @@
     "@types/node": "^22.20.8",
     "eslint": "^10.17.0",
     "eslint-plugin-jest": "^29.18.15",
-    "jest": "^30.5.2",
+    "jest": "^30.4.2",
     "ts-jest": "^29.4.16",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.79.0"
