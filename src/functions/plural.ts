@@ -1,4 +1,7 @@
-// TODO
-// const plural = (str: string): string => {
-//   return str;
-// };
+import { englishInflections } from './inflections';
+
+const plural = (word: string): string => (
+  englishInflections.plural(word)
+);
+
+export { plural };

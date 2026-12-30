@@ -39,6 +39,7 @@ export * from './functions/lowerCaseFirst';
 export * from './functions/lowerCaseWords';
 export * from './functions/numeronym';
 export * from './functions/pascalCase';
+export * from './functions/plural';
 export * from './functions/random';
 export * from './functions/reverse';
 export * from './functions/rot13';
