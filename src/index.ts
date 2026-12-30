@@ -34,6 +34,7 @@ export * from './functions/isStartCased';
 export * from './functions/isStudlyCapped';
 export * from './functions/isUpperCased';
 export * from './functions/kebabCase';
+export * from './functions/loremIpsum';
 export * from './functions/lowerCaseFirst';
 export * from './functions/lowerCaseWords';
 export * from './functions/numeronym';
