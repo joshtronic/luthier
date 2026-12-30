@@ -10,6 +10,13 @@ jobs:
     steps:
     - name: Checkout
       uses: actions/checkout@v6
+      with:
+        fetch-depth: 0
+    - name: Check commit messages
+      if: matrix.node-version == '22' && (github.event_name == 'pull_request' || github.event.before != '0000000000000000000000000000000000000000')
+      env:
+        COMMIT_BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+      run: npm run check:commits
     - name: Setup Node.js
       uses: actions/setup-node@v6
       with:

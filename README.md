@@ -17,6 +17,10 @@
 npm install luthier --save
 # or
 yarn add luthier
+# or
+pnpm add luthier
+# or
+bun add luthier
 ```
 
 ## Usage

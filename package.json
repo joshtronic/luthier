@@ -37,6 +37,7 @@
     "build": "tsc",
     "lint": "eslint src tests",
     "test": "jest",
-    "test:coverage": "jest --coverage"
+    "test:coverage": "jest --coverage",
+    "check:commits": "node scripts/check-commit-messages.js"
   }
 }
