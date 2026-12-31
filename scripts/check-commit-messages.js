@@ -53,8 +53,13 @@ for (const entry of log.split('\x01')) {
     continue;
   }
 
-  if (subject.length > 50) {
-    findings.push(`${sha}: subject is ${subject.length} characters; limit is 50`);
+  const isDependencyBump = /^build\(deps(?:-dev)?\): /.test(subject);
+  const subjectLimit = isDependencyBump ? 72 : 50;
+
+  if (subject.length > subjectLimit) {
+    findings.push(
+      `${sha}: subject is ${subject.length} characters; limit is ${subjectLimit}`,
+    );
   }
 
   if (/^[A-Z]/.test(summary)) {
