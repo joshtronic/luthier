@@ -14,9 +14,11 @@ test: cover mixed-case inputs
 Use `feat` for user-facing additions, `fix` for behavior corrections, and one
 of `build`, `chore`, `ci`, `docs`, `perf`, `refactor`, `revert`, `style`, or
 `test` for other changes. Scopes are optional and use lowercase letters,
-numbers, and hyphens when present. Keep the subject to 50 characters, start
-the summary with a lowercase letter, and omit the ending period. Wrap body
-lines at 72 characters and leave a blank line between the subject and body.
+numbers, and hyphens when present. Keep subjects to 50 characters, except
+`build(deps)` and `build(deps-dev)` dependency bump subjects, which may be up to
+72 characters. Start the summary with a lowercase letter and omit the ending
+period. Wrap body lines at 72 characters and leave a blank line between the
+subject and body.
 
 ## Pull requests
 
