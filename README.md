@@ -17,12 +17,16 @@
 npm install luthier --save
 # or
 yarn add luthier
+# or
+pnpm add luthier
+# or
+bun add luthier
 ```
 
 ## Usage
 
 ```javascript
-import { luthier } from 'luthier';
+import * as luthier from 'luthier';
 ```
 
 ### Functions
@@ -57,13 +61,16 @@ import { luthier } from 'luthier';
 * [`isStudlyCapped`](#isStudlyCapped)
 * [`isUpperCased`](#isUpperCased)
 * [`kebabCase`](#kebabCase)
+* [`LoremIpsum`](#LoremIpsum)
 * [`lowerCaseFirst`](#lowerCaseFirst)
 * [`lowerCaseWords`](#lowerCaseWords)
 * [`numeronym`](#numeronym)
 * [`pascalCase`](#pascalCase)
+* [`plural`](#plural)
 * [`random`](#random)
 * [`reverse`](#reverse)
 * [`rot13`](#rot13)
+* [`singular`](#singular)
 * [`shuffle`](#shuffle)
 * [`snakeCase`](#snakeCase)
 * [`startCase`](#startCase)
@@ -282,6 +289,21 @@ luthier.kebabCase('your string');
 // 'your-string'
 ```
 
+#### `LoremIpsum`
+
+```javascript
+const lorem = new luthier.LoremIpsum();
+
+lorem.paragraph();
+// 'Lorem ipsum dolor sit amet, consectetur adipiscing elit...'
+
+lorem.sentencesArray(2);
+// ['...', '...']
+
+lorem.paragraphs(2, 'p');
+// '<p>...</p>\n\n<p>...</p>'
+```
+
 #### `lowerCaseFirst`
 
 ```javascript
@@ -308,6 +330,16 @@ luthier.numeronym('your string');
 ```javascript
 luthier.pascalCase('your string');
 // 'YourString'
+```
+
+#### `plural`
+
+```javascript
+luthier.plural('city');
+// 'cities'
+
+luthier.plural('person');
+// 'people'
 ```
 
 #### `random`
@@ -337,6 +369,19 @@ luthier.rot13('your string');
 luthier.shuffle('your string');
 // 'nru grsioty'
 ```
+
+#### `singular`
+
+```javascript
+luthier.singular('cities');
+// 'city'
+
+luthier.singular('people');
+// 'person'
+```
+
+`plural` and `singular` handle common English inflections and irregular nouns.
+They do not attempt to cover every English word or proper noun.
 
 #### `snakeCase`
 
@@ -385,4 +430,4 @@ Unlike `startCase`, the `upperCaseWords` method does not apply
 
 ## License
 
-MIT
+GNU General Public License version 3 or later. See [LICENSE](LICENSE) for details.

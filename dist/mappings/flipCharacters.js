@@ -1,7 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.flipCharacters = void 0;
-var flipCharacters = {
+const flipCharacters = {
     a: 'ɐ',
     b: 'q',
     c: 'ɔ',

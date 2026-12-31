@@ -6,12 +6,19 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: ['10', '12', '14', '16']
+        node-version: ['22', '24', '26']
     steps:
     - name: Checkout
-      uses: actions/checkout@v2
+      uses: actions/checkout@v6
+      with:
+        fetch-depth: 0
+    - name: Check commit messages
+      if: matrix.node-version == '22' && (github.event_name == 'pull_request' || github.event.before != '0000000000000000000000000000000000000000')
+      env:
+        COMMIT_BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+      run: npm run check:commits
     - name: Setup Node.js
-      uses: actions/setup-node@v1
+      uses: actions/setup-node@v6
       with:
         node-version: ${{ matrix.node-version }}
     - name: Node.js Version
@@ -19,13 +26,13 @@ jobs:
     - name: NPM Version
       run: npm --version
     - name: Install Dependencies
-      run: npm install
+      run: npm ci
     - name: Run Linter
       run: npm run lint
     - name: Run Tests
       run: npm run test:coverage
     - name: Upload Coverage
-      if: ${{ matrix.node-version == '16' }}
-      uses: codecov/codecov-action@v1
+      if: ${{ matrix.node-version == '26' }}
+      uses: codecov/codecov-action@v5
       with:
         file: ./coverage/lcov.info
